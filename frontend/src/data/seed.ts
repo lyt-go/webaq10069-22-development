@@ -162,6 +162,11 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "id": 5, "status": "草稿", "pending": true, "abnormal": false,
       "入口路径": "/reports/chunk", "挂载路由": "/reports/chunk-analysis", "首次加载": "懒加载",
       "登记编号": "ENTR-0005", "负责人": "赵六", "生效版本": "2.5.0-alpha", "附注": "拆包报告入口，新添页面"
+    },
+    {
+      "id": 6, "status": "待确认", "pending": true, "abnormal": false,
+      "入口路径": "/desk.html", "挂载路由": "/desk.html", "首次加载": "懒加载",
+      "登记编号": "ENTR-0006", "负责人": "赵六", "生效版本": "2.5.0-alpha", "附注": "现场路线图册入口，剖面脚本点击后动态导入，响应可能延迟"
     }
   ],
   "dynamic": [

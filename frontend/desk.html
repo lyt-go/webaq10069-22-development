@@ -1,3 +1,27 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>现场路线图册</title></head>
-<body><nav><a href="/">返回工作台</a></nav><main><h1>现场路线图册</h1><p>北岭步道 · 三段观察路线</p><button id="open">查看沿线剖面</button><section id="profile" aria-live="polite"></section></main><script type="module" src="./desk.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>现场路线图册</title>
+</head>
+<body>
+  <nav><a href="/">返回工作台</a> · <a href="/handoff">交班复查台</a></nav>
+  <main>
+    <h1>现场路线图册</h1>
+    <p>北岭步道 · 三段观察路线</p>
+    <p id="status" data-testid="desk-status" role="status" aria-live="polite">尚未打开剖面</p>
+    <div class="desk-actions">
+      <button id="open" data-testid="open-profile">查看沿线剖面</button>
+      <button id="suspend" data-testid="suspend">挂起原复查</button>
+      <button id="resume" data-testid="resume">恢复并验证</button>
+      <button id="revoke" data-testid="revoke">注销原执行资格</button>
+      <button id="independent-review" data-testid="independent-review">独立复查并办结</button>
+      <button id="evidence" data-testid="evidence">取证下载</button>
+      <button id="close-tab" data-testid="close-tab">关闭原标签</button>
+    </div>
+    <section id="profile" aria-live="polite"></section>
+  </main>
+  <script type="module" src="./desk.js"></script>
+</body>
+</html>

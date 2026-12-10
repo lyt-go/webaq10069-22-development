@@ -69,6 +69,8 @@ playwright-report/
 htmlcov/
 *.lcov
 
+# 本地解压的浏览器系统依赖（无 root 环境下供 Playwright Chromium 使用）
+.local-libs/
 # ===== IDE / 编辑器 =====
 .idea/
 .vscode/
